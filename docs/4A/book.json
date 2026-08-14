@@ -1,7 +1,7 @@
 {
-  "bookName": "译林英语",
-  "bookLevel": "第四册上",
-  "bookCover": "cover.png",
+  "name": "译林英语",
+  "level": "第四册上",
+  "cover": "cover.png",
   "units": [
     {
       "title": "Unit 1 Cartoon Time",
